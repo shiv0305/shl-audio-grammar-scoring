@@ -1,0 +1,9 @@
+numpy 
+pandas 
+librosa
+catboost 
+scikit-learn
+scipy
+matplotlib
+seaborn
+tqdm
